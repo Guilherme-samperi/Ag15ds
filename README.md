@@ -12,7 +12,7 @@ Este projeto consiste no desenvolvimento e evolução do meu portfólio pessoal 
 * **Git & GitHub Pages:** Versionamento de código e hospedagem gratuita do site.
 
 ## Link do Site Publicado
-Acesse o portfólio online através do GitHub Pages: [Clique aqui para acessar](https://github.io)
+Acesse o portfólio online através do GitHub Pages: [Clique aqui para acessar](https://guilherme-samperi.github.io/Ag15ds/)
 
 ## Explicação do Funcionamento do Projeto
 O site funciona como uma *Single Page Application* (página única) responsiva. O usuário utiliza o menu superior fixo (`navbar`) para navegar suavemente entre as seções de Perfil, Habilidades, Projetos e Contato, adaptando-se automaticamente a telas de computadores, tablets e celulares.
